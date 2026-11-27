@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eradev-coherence"
+version = "1.0.0"
+description = "Reference Python SDK and empirical benchmark suite for 5-Role Multi-Agent LLM Coherence and S_adjusted Phantom-Coherence Detection"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "Anton S. Pankratov", email = "to@bfb.one"}
+]
+keywords = ["llm", "multi-agent", "evaluation", "coherence", "hallucination-detection", "benchmark"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
